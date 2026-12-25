@@ -29,16 +29,6 @@
 
 Desarrollo proyectos académicos y personales de extremo a extremo: análisis de necesidades, diseño de interfaces, programación, integración de datos y documentación. Me interesa crear soluciones útiles, accesibles y mantenibles, y seguir fortaleciendo mis prácticas de desarrollo seguro.
 
-## Proyectos destacados
-
-| Proyecto | Descripción | Tecnologías |
-| --- | --- | --- |
-| [KUIDA](https://github.com/bennydeveloper25-boop/KUIDA) | Aplicación Android de apoyo a la comunicación, accesibilidad y orientación. Ganador del primer lugar de proyectos de Ingeniería de Sistemas en la Feria STEM 2026 de UNICIT. | Java, AndroidX, Vosk, YAMNet, ML Kit Digital Ink, Gemini API |
-| [Parfum Lux](https://github.com/bennydeveloper25-boop/Parfum-Lux) | Tienda web de perfumería con catálogo, panel administrativo y API propia. | HTML, CSS, JavaScript, PHP, MySQL |
-| [Cinegold](https://github.com/bennydeveloper25-boop/Cinegold) | Sistema web para cartelera, catálogo, reservaciones y administración de cine. | React, Vite, Node.js, Express, SQL Server |
-| [NicTvChannel Plus](https://github.com/bennydeveloper25-boop/NicTvChannel-Plus) | Aplicación Android de reproducción HLS con Media3 ExoPlayer y configuración remota. | Java, Android Studio, AndroidX, ExoPlayer, Firebase |
-| [Style Gemma](https://github.com/bennydeveloper25-boop/Style-Gemma) | Tienda web con catálogo, cuentas de clientes, administración y gestión de pedidos. | Vue 3, Vite, Node.js, Express, MySQL |
-
 ## Conocimientos técnicos
 
 - **Lenguajes:** Java, C#, JavaScript, PHP, SQL, HTML y CSS
