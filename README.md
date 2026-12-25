@@ -43,19 +43,7 @@ Desarrollo proyectos académicos y personales de extremo a extremo: análisis de
 
 Experiencia académica en revisión técnica de aplicaciones y pruebas autorizadas de seguridad en entornos controlados. Uso Kali Linux y herramientas como Nmap, Hydra, Bettercap y otras herramientas de Kali Linux para identificar riesgos, documentar hallazgos y proponer medidas correctivas. Las pruebas se realizan únicamente sobre sistemas propios o con autorización expresa.
 
-## Formación complementaria
 
-Certificados de asistencia a cursos y jornadas formativas:
-
-- Curso de iniciación al desarrollo con IA — BIG school, 2026
-- Curso de IA: de 0 a agentes — BIG school, 2026
-- Curso de iniciación a la IA — BIG school, 2026
-- Desarrollo con IA: de 0 a producción — BIG school, 2026
-- Herramientas de inteligencia artificial generativa para la producción de contenido multimedia — UNICIT, 2026
-
-## Contacto
-
-Puedes escribirme mediante la sección **Contact info** de mi perfil de GitHub.
 
 
 
